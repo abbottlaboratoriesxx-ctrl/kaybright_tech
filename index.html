@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>KAYBRIGHT TECH | Home</title>
+  <style>
+    /* Global Styles */
+    body {
+      margin: 0;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      color: #f0f0f0;
+      background: linear-gradient(135deg, #0f2027, #203a43, #2c5364);
+      overflow-x: hidden;
+    }
+
+    /* Glassy Header */
+    header {
+      background: rgba(15, 15, 30, 0.7);
+      backdrop-filter: blur(12px);
+      padding: 1rem 2rem;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      border-bottom: 2px solid #ffd700;
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+    }
+    header h1 {
+      margin: 0;
+      color: #ffd700;
+      font-weight: bold;
+      text-shadow: 2px 2px 10px rgba(255, 215, 0, 0.5);
+    }
+    nav ul {
+      list-style: none;
+      display: flex;
+      gap: 1.5rem;
+      margin: 0;
+      padding: 0;
+    }
+    nav a {
+      text-decoration: none;
+      color: #fff;
+      font-weight: bold;
+      transition: 0.3s;
+    }
+    nav a:hover {
+      color: #ffd700;
+      transform: scale(1.1);
+    }
+
+    /* Hero Section */
+    .hero {
+      text-align: center;
+      padding: 6rem 2rem;
+      background: linear-gradient(120deg, #4b0082, #1e90ff);
+      color: white;
+      position: relative;
+      overflow: hidden;
+    }
+    .hero h2 {
+      font-size: 3rem;
+      margin-bottom: 1rem;
+      animation: floatText 6s ease-in-out infinite;
+      text-shadow: 0 0 20px rgba(0,0,0,0.5);
+    }
+    .hero p {
+      font-size: 1.3rem;
+      margin-bottom: 2rem;
+    }
+    .btn {
+      background: #ffd700;
+      color: #111;
+      padding: 1rem 1.8rem;
+      border: none;
+      border-radius: 8px;
+      font-weight: bold;
+      cursor: pointer;
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+      box-shadow: 0 5px 15px rgba(255, 215, 0, 0.4);
+    }
+    .btn:hover {
+      transform: scale(1.1);
+      box-shadow: 0 10px 25px rgba(255, 215, 0, 0.7);
+    }
+    @keyframes floatText {
+      0% { transform: translateY(0); }
+      50% { transform: translateY(-20px); }
+      100% { transform: translateY(0); }
+    }
+
+    /* Services Section */
+    .services {
+      padding: 4rem 2rem;
+      background: linear-gradient(135deg, #141e30, #243b55);
+    }
+    .services h2 {
+      text-align: center;
+      font-size: 2.5rem;
+      margin-bottom: 3rem;
+      color: #ffd700;
+      text-shadow: 0 0 12px rgba(255,215,0,0.6);
+    }
+    .service-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 2rem;
+      max-width: 1100px;
+      margin: auto;
+    }
+    .card {
+      background: rgba(255,255,255,0.08);
+      backdrop-filter: blur(10px);
+      border-radius: 15px;
+      padding: 2rem;
+      text-align: center;
+      transition: transform 0.5s ease, box-shadow 0.5s ease;
+      box-shadow: 0 10px 25px rgba(0,0,0,0.3);
+      position: relative;
+      overflow: hidden;
+    }
+    .card:hover {
+      transform: translateY(-15px) scale(1.05) rotateX(5deg);
+      box-shadow: 0 15px 35px rgba(0,0,0,0.5);
+    }
+    .card img {
+      width: 70px;
+      margin-bottom: 1rem;
+      animation: floatIcon 5s ease-in-out infinite;
+    }
+    @keyframes floatIcon {
+      0% { transform: translateY(0); }
+      50% { transform: translateY(-8px); }
+      100% { transform: translateY(0); }
+    }
+    .card h3 {
+      margin-bottom: 1rem;
+      color: #ffd700;
+    }
+    .card p {
+      font-size: 1rem;
+      line-height: 1.6;
+    }
+
+    /* Gallery */
+    .images {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 1.2rem;
+      padding: 3rem 2rem;
+    }
+    .images img {
+      width: 250px;
+      border-radius: 12px;
+      transition: transform 0.5s ease, box-shadow 0.5s ease;
+      box-shadow: 0 5px 20px rgba(0,0,0,0.4);
+    }
+    .images img:hover {
+      transform: perspective(600px) rotateY(15deg) rotateX(5deg) scale(1.05);
+      box-shadow: 0 15px 40px rgba(0,0,0,0.6);
+    }
+
+    /* Footer */
+    footer {
+      text-align: center;
+      padding: 2rem;
+      background: #0d0d0d;
+      color: #bbb;
+      margin-top: 2rem;
+    }
+    footer a {
+      color: #ffd700;
+      text-decoration: none;
+      font-weight: bold;
+    }
+    footer a:hover {
+      text-decoration: underline;
+    }
+  </style>
+</head>
+<body>
+  <!-- Header -->
+  <header>
+    <h1>KAYBRIGHT TECH</h1>
+    <nav>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="services.html">Services</a></li>
+        <li><a href="training.html">Training</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- Hero -->
+  <section class="hero">
+    <h2>Building Your Future with Digital Skills 🚀</h2>
+    <p>We empower individuals to transform technology into real income opportunities and lifelong success.</p>
+    <button class="btn">Get Started</button>
+  </section>
+
+  <!-- Services -->
+  <section class="services">
+    <h2>Our Professional Services</h2>
+    <div class="service-grid">
+      <div class="card">
+        <img src="icons/coding.png" alt="Digital Skills">
+        <h3>💻 Digital Skills Training</h3>
+        <p>Hands-on training in coding, digital marketing, and IT skills to prepare you for the digital economy.</p>
+      </div>
+      <div class="card">
+        <img src="icons/design.png" alt="Design">
+        <h3>🎨 Creative Design</h3>
+        <p>Logos, banners, and branding materials that reflect professionalism and creativity.</p>
+      </div>
+      <div class="card">
+        <img src="icons/web.png" alt="Web Development">
+        <h3>🌐 Website Design</h3>
+        <p>Responsive, modern websites built with sleek UI/UX to take your business online effectively.</p>
+      </div>
+      <div class="card">
+        <img src="icons/marketing.png" alt="Marketing">
+        <h3>📈 Network Marketing</h3>
+        <p>Professional mentorship in network marketing strategies to help you scale income streams.</p>
+      </div>
+      <div class="card">
+        <img src="icons/trading.png" alt="Trading">
+        <h3>💹 Online Trading Basics</h3>
+        <p>Step-by-step training on trading platforms and fundamentals to get you started confidently.</p>
+      </div>
+      <div class="card">
+        <img src="icons/support.png" alt="Support">
+        <h3>🤝 Mentorship & Support</h3>
+        <p>Lifetime mentorship programs, community support, and real-world project collaborations.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Animated Image Gallery -->
+  <section class="images">
+    <img src="dialux evo.jpg" alt="Project 1">
+    <img src="dialux.jpg" alt="Project 2">
+    <img src="lighting dialux.jpg" alt="Project 3">
+    <img src="image (2).png" alt="Project 4">
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>&copy; 2025 Kaybright Tech. All Rights Reserved. | <a href="https://wa.me/+2348076956241" target="_blank">WhatsApp Us</a></p>
+  </footer>
+</body>
+</html>
